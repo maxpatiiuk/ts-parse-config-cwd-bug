@@ -41,7 +41,7 @@ files: []
 3. Call ts.parseJsonConfigFileContent and see that "include" is resolved incorrectly:
 
    ```sh
-   node typeScript.js
+   node reproduction.js
    ```
 
    The `package/package/*.ts` is wrong.
